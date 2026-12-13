@@ -6,34 +6,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101113">
-  <meta name="description" content="Портфолио разработчика: проекты на JavaScript и Django.">
+  <meta name="description" content="Portfolio of a developer: projects on JavaScript and Django.">
   <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.ico' %}">
-  <title>Анзорье Симон Дмитриевич — веб-разработчик</title>
+  <title>Simon Anzore — Web Developer</title>
   {% load static %}
   <link rel="stylesheet" href="{% static 'css/main.css' %}">
 </head>
 <body>
   <div class="site-shell">
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="На главную"><span class="brand-mark">W<span style='color: var(--accent)'>.</span></span><span>Анзорье С. Д.</span></a>
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#about">Обо мне</a>
-        <a href="#projects">Проекты</a>
-        <a href="#contacts">Контакты</a>
+      <a class="brand" href="#top" aria-label="To main"><span class="brand-mark">W<span style='color: var(--accent)'>.</span></span><span>Simon Anzore</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contacts">Contacts</a>
       </nav>
-      <a class="header-link" href="mailto:simonanzore@gmail.com">Написать мне <span aria-hidden="true">↗</span></a>
+      <a class="header-link" href="mailto:simonanzore@gmail.com">Write to me <span aria-hidden="true">↗</span></a>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <span class="eyebrow"><span class="live-dot"></span> ПОРТФОЛИО / JAVASCRIPT + DJANGO</span>
-          <p class="hero-intro">Привет, меня зовут Анзорье Симон Дмитриевич</p>
-          <h1 id="hero-title">Создаю сайты<br>от идеи до <em>запуска.</em></h1>
-          <p class="hero-description">В этом портфолио — community-платформа, блог и сайт с покупками на Django. Посмотрите проекты и свяжитесь со мной.</p>
+          <span class="eyebrow"><span class="live-dot"></span> PORTFOLIO / JAVASCRIPT + DJANGO</span>
+          <p class="hero-intro">Hello, my name is Simon Anzore</p>
+          <h1 id="hero-title">I create websites<br>from idea to <em>launch.</em></h1>
+          <p class="hero-description">In this portfolio — a community platform, blog built with Django, e-commerce site built with Django + Vue and weather app built with React. Check out my projects and get in touch!</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Смотреть проекты <span aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="#contacts">Связаться со мной <span aria-hidden="true">→</span></a>
+            <a class="button button-primary" href="#projects">View Projects <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#contacts">Contact Me <span aria-hidden="true">→</span></a>
           </div>
         </div>
         <div class="hero-art" aria-hidden="true">
@@ -41,38 +41,41 @@
           <div class="art-center"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-letter">W<span>.</span></span></div>
           <div class="art-bottom"><span>FRONTEND × BACKEND</span><span>↗ 2026</span></div>
         </div>
-        <div class="hero-index" aria-hidden="true">01 — ВВЕДЕНИЕ</div>
+        <div class="hero-index" aria-hidden="true">01 — INTRODUCTION</div>
       </section>
 
       <section class="about section" id="about" aria-labelledby="about-title">
-        <div class="section-label"><span>01 / ОБО МНЕ</span><span class="label-rule"></span></div>
+        <div class="section-label"><span>01 / ABOUT ME</span><span class="label-rule"></span></div>
         <div class="about-grid">
-          <h2 id="about-title">Интерфейс.<br><span>Логика. Сайт.</span></h2>
-          <div class="about-copy"><p>Junior Fullstack Developer. Разрабатываю веб-приложения на Python и Django, создаю пользовательские интерфейсы на JavaScript и VueJS. Работаю с REST API, базами данных и интеграцией клиентской и серверной частей.</p><div class="skill-list" aria-label="Технологии"><span>HTML / CSS</span><span>JavaScript</span><span>Python</span><span>Django</span><span>VueJS</span></div></div>
+          <h2 id="about-title">Interface.<br><span>Logic. Website.</span></h2>
+          <div class="about-copy"><p>Junior Frontend Developer. I develop web applications with Python and Django, create user interfaces with JavaScript(VueJS, React). I work with REST API, databases and integration of client and server sides.</p>
+            <div class="skill-list" aria-label="Technologies"><span>React</span><span>VueJS</span><span>HTML / CSS</span><span>JavaScript</span><span>Python</span><span>Django</span>
+            </div>
+          </div>
         </div>
       </section>
 
       <section class="projects section" id="projects" aria-labelledby="projects-title">
-        <div class="section-label"><span>02 / ИЗБРАННЫЕ РАБОТЫ</span><span class="label-rule"></span><span>01 — 04</span></div>
-        <div class="section-heading"><h2 id="projects-title">Мои проекты<span>.</span></h2><p>Проекты с интерфейсом и серверной частью.</p></div>
+        <div class="section-label"><span>02 / FEATURED WORK</span><span class="label-rule"></span><span>01 — 04</span></div>
+        <div class="section-heading"><h2 id="projects-title">My Projects<span>.</span></h2><p>Projects with interface and server-side components.</p></div>
         <div class="project-grid">
 
           <article class="project-card">
             <div class="project-visual visual-blog" aria-hidden="true">
               <div class="mock-browser">
-                <img src="{% static '/images/1.png' %}" alt="">
+                <img src="{% static '/images/4.png' %}" alt="">
               </div>
-              <span class="visual-number">01 — Simpy</span>
+              <span class="visual-number">01 — WeatherApp</span>
             </div>
             <div class="project-info">
               <div>
-                <span class="project-type">DJANGO / COMMUNITY PLATFORM</span>
-                <h3>Community-платформа</h3>
-                <p>Community-платформа на Django для публикации новостей и статей, управления профилями пользователей и общения через контактную форму. Адаптивный дизайн.</p>
+                <span class="project-type">REACT / APIs</span>
+                <h3>WeatherApp</h3>
+                <p>Simple weather application built with React and integrated with weather, image and location APIs.</p>
               </div>
               <div class='project-links'>
-                <a class="project-link" target='_blank' href="https://github.com/s-anz77/django-simpy" title="Смотреть на GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
-                <a class="project-link" target='_blank' href="https://simpy.up.railway.app/" title="Перейти на сайт">↗</a>
+                <a class="project-link" target='_blank' href="https://github.com/s-anz77/WeatherApp" title="View on GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
+                <a class="project-link" target='_blank' href="https://weatherapp-anzore.up.railway.app/" title="Visit Website">↗</a>
               </div>
             </div>
           </article>
@@ -87,12 +90,12 @@
             <div class="project-info">
               <div>
                 <span class="project-type">DJANGO / E-LEARNING</span>
-                <h3>Платформа для онлайн-обучения</h3>
-                <p>Образовательная платформа с каталогом курсов и уроков. Бесплатный доступ к открытым курсам и бессрочный Full-доступ к платным курсам. Адаптивный дизайн.</p>
+                <h3>E-learning Platform</h3>
+                <p>Educational platform with a catalog of courses and lessons. Free access to open courses and lifetime full access to paid courses. Responsive design.</p>
               </div>
               <div class='project-links'>
-                <a class="project-link" target='_blank' href="https://github.com/s-anz77/django-upskill" title="Смотреть на GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
-                <a class="project-link" target='_blank' href="https://my-upskill.up.railway.app/" title="Перейти на сайт">↗</a>
+                <a class="project-link" target='_blank' href="https://github.com/s-anz77/django-upskill" title="View on GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
+                <a class="project-link" target='_blank' href="https://my-upskill.up.railway.app/" title="Visit Website">↗</a>
               </div>
             </div>
           </article>
@@ -108,11 +111,11 @@
               <div>
                 <span class="project-type">DJANGO REST FRAMEWORK / VUEJS</span>
                 <h3>E-Shopping</h3>
-                <p>Интернет-магазин с каталогом товаров, REST API и пользовательским интерфейсом на VueJS. Адаптивный дизайн.</p>
+                <p>Online store with a product catalog, REST API and a user interface on VueJS. Responsive design.</p>
               </div>
               <div class='project-links'>
-                <a class="project-link" target='_blank' href="https://github.com/s-anz77/myshop" title="Смотреть на GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
-                <a class="project-link" target='_blank' href="https://anzore-shop.up.railway.app/" title="Перейти на сайт">↗</a>
+                <a class="project-link" target='_blank' href="https://github.com/s-anz77/myshop" title="View on GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
+                <a class="project-link" target='_blank' href="https://anzore-shop.up.railway.app/" title="Visit Website">↗</a>
               </div>
             </div>
           </article>
@@ -120,18 +123,19 @@
           <article class="project-card">
             <div class="project-visual visual-shop" aria-hidden="true">
               <div class="mock-browser">
-                <img src="{% static '/images/4.png' %}" alt="">
+                <img src="{% static '/images/1.png' %}" alt="">
               </div>
-              <span class="visual-number">04 — Портфолио</span>
+              <span class="visual-number">04 — Simpy</span>
             </div>
             <div class="project-info">
               <div>
-                <span class="project-type">DJANGO / PORTFOLIO</span>
-                <h3>Моё портфолио</h3>
-                <p>Тот самый сайт, на котором вы сейчас это читаете.</p>
+                <span class="project-type">DJANGO / COMMUNITY PLATFORM</span>
+                <h3>Community Platform</h3>
+                <p>Community platform on Django for publishing news and articles, managing user profiles and communication through a contact form. Responsive design.</p>
               </div>
               <div class='project-links'>
-                <a class="project-link" target='_blank' href="https://github.com/s-anz77/Portfolio" title="Смотреть на GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
+                <a class="project-link" target='_blank' href="https://github.com/s-anz77/django-simpy" title="View on GitHub"><img src="{% static "images/github.png" %}" alt=""></a>
+                <a class="project-link" target='_blank' href="https://simpy.up.railway.app/" title="Visit Website">↗</a>
               </div>
             </div>
           </article>
@@ -139,9 +143,9 @@
         </div>
       </section>
 
-      <section class="contact section" id="contacts" aria-labelledby="contact-title"><div class="section-label"><span>03 / КОНТАКТЫ</span><span class="label-rule"></span></div><div class="contact-body"><div><span class="eyebrow">ЕСТЬ ИДЕЯ?</span><h2 id="contact-title">Давайте создадим<br><em>что-то интересное.</em></h2><p>Напишите мне, и мы обсудим ваш проект.</p></div><a class="contact-button" target='blank_' href="mailto:simonanzore@gmail.com" aria-label="Отправить письмо на simonanzore@gmail.com">↗</a></div><div class="contact-details"><a href="mailto:simonanzore@gmail.com" target='blank_'>simonanzore@gmail.com</a><a href="https://t.me/s_anz77" target='blank_'>t.me/s_anz77</a><a href="https://github.com/s-anz77" target='blank_'>github.com/s-anz77</a></div></section>
+      <section class="contact section" id="contacts" aria-labelledby="contact-title"><div class="section-label"><span>03 / CONTACTS</span><span class="label-rule"></span></div><div class="contact-body"><div><span class="eyebrow">HAVE AN IDEA?</span><h2 id="contact-title">Let's create<br><em>something interesting.</em></h2><p>Write me, and we'll discuss your project.</p></div><a class="contact-button" target='blank_' href="mailto:simonanzore@gmail.com" aria-label="Send email to simonanzore@gmail.com">↗</a></div><div class="contact-details"><a href="mailto:simonanzore@gmail.com" target='blank_'>simonanzore@gmail.com</a><a href="https://t.me/s_anz77" target='blank_'>t.me/s_anz77</a><a href="https://github.com/s-anz77" target='blank_'>github.com/s-anz77</a></div></section>
     </main>
-    <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">W<span style='color: var(--accent)'>.</span></span><span>Анзорье С. Д.</span></span></a><span>Портфолио веб-разработчика</span><a href="#top">Наверх ↑</a></footer>
+    <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">W<span style='color: var(--accent)'>.</span></span><span>Simon Anzore</span></span></a><span>Portfolio of a Web Developer</span><a href="#top">Back to Top ↑</a></footer>
   </div>
 </body>
 </html>
